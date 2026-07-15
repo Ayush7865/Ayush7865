@@ -17,7 +17,7 @@
 
 **[PotholeGuard](#)** — Smart Road Monitoring & Pothole Detection System
 IoT-enabled system using ESP32 + MPU6050 sensor fusion to detect road anomalies in real time, streaming GPS-tagged data to a live MERN dashboard for road-condition monitoring.
-`ESP32` `MPU6050` `GPS` `CAN Bus` `MERN`
+`ESP32` `MPU6050` `GPS` `MERN`
 
 **[Wanderlust](#)** — Full-Stack Travel Listing Platform
 Deployed travel listing app with complete CRUD functionality, secure auth via Passport.js, and session-based access control.
@@ -50,10 +50,6 @@ Peer-to-peer video, audio, chat, and screen sharing built with WebRTC signaling 
 
 ### 📊 GitHub Stats
 
-<p align="center">
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=ayush7865&show_icons=true&theme=default&hide_border=true" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ayush7865&layout=compact&hide_border=true" />
-</p>
 
 <p align="center">
 <img src="https://github-readme-streak-stats.herokuapp.com/?user=ayush7865&hide_border=true" alt="streak stats" />
