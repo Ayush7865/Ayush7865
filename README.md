@@ -27,7 +27,6 @@ Deployed travel listing app with complete CRUD functionality, secure auth via Pa
 Peer-to-peer video, audio, chat, and screen sharing built with WebRTC signaling over Socket.io.
 `React` `WebRTC` `Socket.io`
 
-> Replace the `#` links above with your actual repo URLs.
 
 ---
 
