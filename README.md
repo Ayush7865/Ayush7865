@@ -1,34 +1,60 @@
-<a href="https://rishavchanda.io">
-  <img src="https://img.freepik.com/free-photo/glasses-lie-laptop-reflecting-light-from-screen-dark_169016-52267.jpg?semt=ais_hybrid&w=740&q=80" alt="MasterHead" width="1000"/>
-</a>
+<h1 align="center">Ayush Kumar Jha</h1>
+<h3 align="center">Full-Stack Developer (MERN) · IoT · B.Tech ECE @ SRM · BS Data Science @ IIT Madras</h3>
 
-<h1 align="center">Hi, I'm Ayush Kumar Jha</h1>
-<h3 align="center">A passionate developer from India</h3>
-<img align="right" alt="Coding" width="400" src="https://camo.githubusercontent.com/4d9f5ecceb711eec6e2018f38a5677dc657c9738d4a65ba3b928c41c0a45b439/68747470733a2f2f6d69726f2e6d656469756d2e636f6d2f6d61782f313336302f302a37513379765349765f7430696f4a2d5a2e676966">
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=ayush7865&label=Profile%20views&color=0e75b6&style=flat" alt="ayush7865" /> </p>
-
-- 🌱 I’m currently learning **React**
-
-- 💬 Ask me about **MERN**
-
-- 📫 How to reach me **ayushkumarjha.dev@gmail.com**
-
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://linkedin.com/in/www.linkedin.com/in/ayush-kumar-jha21" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="www.linkedin.com/in/ayush-kumar-jha21" height="30" width="40" /></a>
-<a href="https://instagram.com/aayu_shh03" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="aayu_shh03" height="30" width="40" /></a>
+<p align="center">
+  Building web apps and hardware-integrated systems — from full-stack platforms to a real-time IoT road monitoring system.
 </p>
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> </p>
+<p align="center">
+<a href="https://www.linkedin.com/in/ayush-kumar-jha21" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+<a href="mailto:ayushkumarjha.dev@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+<a href="https://leetcode.com/u/AyushKumarJha" target="_blank"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" /></a>
+</p>
 
-<br/><br/>
-[![LeetCode Stats](https://leetcard.jacoblin.cool/AyushKumarJha?theme=dark&font=Montserrat&ext=heatmap)](https://leetcode.com/u/AyushKumarJha)
+---
 
-<br/><br/>
-<p><img align="left" width="400" src="https://github-readme-stats.vercel.app/api/top-langs?username=ayush7865&show_icons=true&locale=en&layout=compact" alt="ayush7865" /></p>
-<br/><br/>
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=ayush7865&show_icons=true&locale=en" alt="ayush7865" /></p>
-<br/><br/>
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=ayush7865&" alt="ayush7865" /></p>
+### 🚀 Featured Projects
 
+**[PotholeGuard](#)** — Smart Road Monitoring & Pothole Detection System
+IoT-enabled system using ESP32 + MPU6050 sensor fusion to detect road anomalies in real time, streaming GPS-tagged data to a live MERN dashboard for road-condition monitoring.
+`ESP32` `MPU6050` `GPS` `CAN Bus` `MERN`
+
+**[Wanderlust](#)** — Full-Stack Travel Listing Platform
+Deployed travel listing app with complete CRUD functionality, secure auth via Passport.js, and session-based access control.
+`Node.js` `Express` `MongoDB` `EJS` `Passport.js`
+
+**[NexMeet](#)** — Real-Time Video Conferencing App
+Peer-to-peer video, audio, chat, and screen sharing built with WebRTC signaling over Socket.io.
+`React` `WebRTC` `Socket.io`
+
+> Replace the `#` links above with your actual repo URLs.
+
+---
+
+### 🛠️ Tech Stack
+
+<p align="left">
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="36" height="36"/>
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="36" height="36"/>
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="36" height="36"/>
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="36" height="36"/>
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="node" width="36" height="36"/>
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="36" height="36"/>
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="36" height="36"/>
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="36" height="36"/>
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="36" height="36"/>
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/git/git-original-wordmark.svg" alt="git" width="36" height="36"/>
+</p>
+
+---
+
+### 📊 GitHub Stats
+
+<p align="center">
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=ayush7865&show_icons=true&theme=default&hide_border=true" />
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ayush7865&layout=compact&hide_border=true" />
+</p>
+
+<p align="center">
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=ayush7865&hide_border=true" alt="streak stats" />
+</p>
