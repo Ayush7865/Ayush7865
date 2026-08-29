@@ -19,7 +19,7 @@
 IoT-enabled system using ESP32 + MPU6050 sensor fusion to detect road anomalies in real time, streaming GPS-tagged data to a live MERN dashboard for road-condition monitoring.
 `ESP32` `MPU6050` `GPS` `MERN`
 
-**[Wanderlust](#)** — Full-Stack Travel Listing Platform
+**[Wanderlust](https://wanderlust-1-x8r6.onrender.com)** — Full-Stack Travel Listing Platform
 Deployed travel listing app with complete CRUD functionality, secure auth via Passport.js, and session-based access control.
 `Node.js` `Express` `MongoDB` `EJS` `Passport.js`
 
