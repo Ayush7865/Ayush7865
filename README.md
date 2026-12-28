@@ -9,7 +9,7 @@
 <h3 align="center">B.Tech ECE @ SRM · BS Data Science @ IIT Madras</h3>
 
 <p align="center">
-  I build web apps and hardware-integrated systems, from full-stack platforms to real-time IoT road monitoring.
+  I build MERN web apps and connect them to hardware, like a pothole detector that reports road damage with GPS location.
 </p>
 
 <p align="center">
@@ -24,16 +24,12 @@
 ### 🚀 Featured Projects
 
 #### 🛣️ PotholeGuard: IoT Road Monitoring
-[Code](https://github.com/Ayush7865/Pothole-Guard)
+[Live Demo](https://pothole-guard.onrender.com/) · [Code](https://github.com/Ayush7865/Pothole-Guard)
 
 - ESP32 with ultrasonic + IMU sensor fusion detects road anomalies and tags them with GPS location.
 - MERN web dashboard for monitoring road conditions.
 
 `ESP32` `MPU6050` `GPS` `React` `Express` `MongoDB`
-
-<!-- Add your demo GIF here:
-<p align="center"><img src="assets/potholeguard-demo.gif" width="600" alt="PotholeGuard demo" /></p>
--->
 
 #### 🧞 CareerGenie: GenAI Job Preparation
 [Live Demo](https://careergenie-frontend-kakb.onrender.com) · [Code](https://github.com/Ayush7865/CareerGenie)
@@ -56,7 +52,7 @@
 ### 🛠️ Tech Stack
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=js,java,python,react,nodejs,express,mongodb,mysql,html,css,git&perline=6" alt="JavaScript, Java, Python, React, Node.js, Express, MongoDB, MySQL, HTML, CSS, Git" />
+  <img src="https://skillicons.dev/icons?i=js,java,python,react,nodejs,express,mongodb,mysql,html,css,git&perline=11" alt="JavaScript, Java, Python, React, Node.js, Express, MongoDB, MySQL, HTML, CSS, Git" />
 </p>
 
 <p align="center">
